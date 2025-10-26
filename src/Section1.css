@@ -1,0 +1,90 @@
+img{
+    position: relative;
+}
+.top {
+    position: absolute;
+    top: 45%;
+    left:16%;
+    font-weight: 600;
+    transition: all 1s;
+    transform: scale(1.2);
+}
+h1{
+    position: absolute;
+    top: 50%;
+    left:20%;
+    transition: all 1s;
+    transform: scale(1.5);
+}
+.bottom{
+    position: absolute;
+    top: 60%;
+    left:17%;
+    width: 550px;
+    transition: all 1s;
+    opacity: .5;
+    transform: scale(1.1);
+}
+ .shop{
+   width: 140px;
+  height: 50px;
+  position: absolute;
+  top: 70%;
+  left:15%;
+  border-radius: 40px;
+  background-color:#c6e4e7;
+}
+.shop:hover{
+  color: white;
+  background-color: black;
+ transition: all 2s;
+}
+@media (max-width: 600px) {
+  .img1 {
+    width: 120%;
+  }
+  .top{
+    transform: none;
+    left: 10%;
+  }
+  h1{
+    transform: none;
+    left: 10%;
+  }
+  .bottom{
+    transform: none;
+    left: 10%;
+    width: 250px;
+  }
+   .shop{
+    top: 80%;
+  }
+
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+   .img1 {
+    width: 100%;
+  }
+  .top{
+    transform: none;
+    left: 10%;
+  }
+  h1{
+    transform: none;
+    left: 10%;
+  }
+  .bottom{
+    transform: none;
+    left: 10%;
+    width: 350px;
+  }
+   .shop{
+    top: 75%;
+  }
+}
+
+@media (min-width: 1025px) {
+  .img1 {
+    width: 100%;
+  }
+}
